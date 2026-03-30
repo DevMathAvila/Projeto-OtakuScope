@@ -91,12 +91,12 @@ export function PersonagemGrafo({
         enableNodeDrag={false}
         height={graphHeight}
         linkColor={() => "rgba(255,107,0,0.22)"}
-        linkDirectionalParticles={0}
+        linkDirectionalParticleColor={() => "rgba(255,107,0,0.55)"}
+        linkDirectionalParticleSpeed={isCompact ? 0.0035 : 0.0045}
+        linkDirectionalParticleWidth={isCompact ? 2 : 2.4}
+        linkDirectionalParticles={isCompact ? 1 : 2}
         linkWidth={isCompact ? 1 : 1.3}
         warmupTicks={isCompact ? 10 : 24}
-        onEngineStop={() => {
-          graphRef.current?.pauseAnimation?.();
-        }}
         nodeCanvasObject={(node, ctx, globalScale) => {
           const radius = isCompact ? 13 : 17;
           const label = String(node.name);
@@ -107,7 +107,7 @@ export function PersonagemGrafo({
           ctx.textAlign = "center";
           ctx.textBaseline = "top";
 
-          if (imageSrc && !isCompact) {
+          if (imageSrc) {
             let image = imageCacheRef.current.get(imageSrc);
 
             if (!image) {

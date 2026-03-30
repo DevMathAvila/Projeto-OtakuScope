@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3f7ff" />
+      <stop offset="52%" stop-color="#cad8ff" />
+      <stop offset="100%" stop-color="#637dff" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="720" fill="url(#bg)" />
+  <text x="96" y="540" fill="#13214f" font-family="Arial, sans-serif" font-size="92" font-weight="700" letter-spacing="6">
+    Solo Leveling
+  </text>
+  <text x="96" y="612" fill="#13214f" fill-opacity="0.72" font-family="Arial, sans-serif" font-size="28">
+    Substitua este arquivo por /public/anime-banners/solo-leveling/page-banner.jpg
+  </text>
+</svg>

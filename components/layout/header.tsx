@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -68,8 +69,15 @@ export function Header() {
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
           <Link className="min-w-0 flex items-center gap-3" href="/">
-            <div className="stamp-cut flex h-11 w-11 shrink-0 items-center justify-center border border-ember/40 bg-gradient-to-br from-[#ffb36d] via-ember to-[#ff9155] text-lg tracking-[0.08em] text-white shadow-stamp sm:h-12 sm:w-12">
-              OS
+            <div className="relative h-16 w-16 shrink-0 overflow-hidden sm:h-[4.5rem] sm:w-[4.5rem]">
+              <Image
+                alt="Logo Otaku Scope"
+                className="object-contain"
+                fill
+                priority
+                sizes="(max-width: 640px) 64px, 72px"
+                src="/otakuscope.png"
+              />
             </div>
             <div className="min-w-0">
               <p className="truncate text-base tracking-[0.14em] text-ink sm:text-lg sm:tracking-[0.18em]">Otaku Scope</p>

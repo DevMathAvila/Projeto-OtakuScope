@@ -14,6 +14,7 @@ export const meta: AnimeMeta = {
   releaseDay: "Anime em exibicao no radar recente",
   coverGradient: "from-[#fff5e9] via-[#ffd59f] to-[#f59e0b]",
   coverImageSrc: "/covers/sakamoto-days/card.jpg",
+  pageBannerSrc: "/anime-banners/sakamoto-days/page-banner.svg",
   accentColor: "#f59e0b",
   tags: ["Acao", "Comedia", "Assassinos"],
   featuredCharacterSlugs: ["taro-sakamoto", "shin-asakura", "lu-shaotang"],

@@ -81,7 +81,7 @@ export function HomeBannerCarousel({ banners }: { banners: HomeBanner[] }) {
 
   return (
     <section
-      className="relative isolate w-screen overflow-hidden bg-white [margin-left:calc(50%-50vw)]"
+      className="relative isolate h-[100dvh] min-h-[100dvh] w-screen overflow-hidden bg-white [margin-left:calc(50%-50vw)]"
       onTouchEnd={handleTouchEnd}
       onTouchStart={handleTouchStart}
     >
@@ -127,14 +127,14 @@ export function HomeBannerCarousel({ banners }: { banners: HomeBanner[] }) {
       <div className="absolute inset-0 bg-[linear-gradient(180deg,_rgba(26,10,0,0.16)_0%,_rgba(26,10,0,0.26)_48%,_rgba(26,10,0,0.62)_100%)]" />
       <div className="absolute inset-0 bg-grid-fade grid-fade opacity-10" />
 
-      <div className="relative z-[3] mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-3 pb-8 pt-20 sm:px-5 sm:pb-12 sm:pt-24 lg:px-6 lg:pb-20 lg:pt-28">
-        <div className="pointer-events-auto max-w-3xl space-y-4 rounded-[28px] bg-[linear-gradient(180deg,_rgba(26,10,0,0.16)_0%,_rgba(26,10,0,0.34)_100%)] p-4 shadow-[0_14px_38px_rgba(0,0,0,0.18)] sm:space-y-5 sm:rounded-[32px] sm:p-6">
+      <div className="relative z-[3] mx-auto flex min-h-[100dvh] max-w-7xl flex-col justify-end px-3 pb-6 pt-20 sm:px-5 sm:pb-12 sm:pt-24 lg:px-6 lg:pb-20 lg:pt-28">
+        <div className="pointer-events-auto max-w-3xl space-y-4 rounded-[24px] bg-[linear-gradient(180deg,_rgba(26,10,0,0.16)_0%,_rgba(26,10,0,0.34)_100%)] p-4 shadow-[0_14px_38px_rgba(0,0,0,0.18)] sm:space-y-5 sm:rounded-[32px] sm:p-6">
           <Badge className="border-white/65 bg-white text-[#ff5a00] shadow-none">Destaque da semana</Badge>
           <div className="space-y-4">
             <p className="editorial-number inline-block rounded-full border border-white/35 bg-[rgba(255,255,255,0.14)] px-3 py-1 text-xs uppercase text-white/95 shadow-[0_8px_26px_rgba(0,0,0,0.22)] drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)]">
               Otaku Scope Selection
             </p>
-            <h1 className="max-w-4xl text-4xl leading-[0.94] tracking-[0.05em] text-white drop-shadow-[0_8px_30px_rgba(0,0,0,0.32)] sm:text-6xl lg:text-8xl">
+            <h1 className="max-w-4xl text-[2.2rem] leading-[0.94] tracking-[0.05em] text-white drop-shadow-[0_8px_30px_rgba(0,0,0,0.32)] sm:text-6xl lg:text-8xl">
               {activeBanner.title}
             </h1>
             <p className="max-w-2xl text-sm leading-7 font-medium text-white/95 drop-shadow-[0_6px_20px_rgba(0,0,0,0.38)] sm:text-lg sm:leading-8">
@@ -153,7 +153,7 @@ export function HomeBannerCarousel({ banners }: { banners: HomeBanner[] }) {
           </Link>
         </div>
 
-        <div className="pointer-events-auto mt-8 flex flex-col gap-4 sm:mt-12 sm:flex-row sm:items-center sm:justify-between">
+        <div className="pointer-events-auto mt-6 flex flex-col gap-4 sm:mt-12 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
             {banners.map((banner, index) => (
               <button

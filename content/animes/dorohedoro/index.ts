@@ -14,6 +14,7 @@ export const meta: AnimeMeta = {
   releaseDay: "Primeira temporada exibida de 12 de janeiro a 29 de marco de 2020",
   coverGradient: "from-[#fff2e3] via-[#ffd4aa] to-[#ff8c42]",
   coverImageSrc: "/covers/dorohedoro/card.jpg",
+  pageBannerSrc: "/anime-banners/dorohedoro/page-banner.svg",
   accentColor: "#ff8c42",
   tags: ["Dark Fantasy", "Seinen", "Caos urbano"],
   featuredCharacterSlugs: ["caiman", "nikaido", "shin"],

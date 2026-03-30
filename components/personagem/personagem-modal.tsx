@@ -75,12 +75,12 @@ export function PersonagemModal({
   return (
     <div
       aria-modal="true"
-      className="fixed inset-0 z-[120] flex items-center justify-center bg-[#1a0a00]/45 px-4 py-6 backdrop-blur-md"
+      className="fixed inset-0 z-[120] flex items-center justify-center bg-[#1a0a00]/45 px-3 py-3 backdrop-blur-md sm:px-4 sm:py-6"
       onClick={onClose}
       role="dialog"
     >
       <div
-        className="panel relative h-[92vh] w-full max-w-6xl overflow-hidden p-0"
+        className="panel relative h-[94dvh] w-full max-w-6xl overflow-hidden p-0 sm:h-[92vh]"
         onClick={(event) => event.stopPropagation()}
       >
         <button
@@ -93,9 +93,7 @@ export function PersonagemModal({
         </button>
 
         <div className="flex h-full min-h-0 flex-col">
-          <div
-            className={`relative min-h-[135px] overflow-hidden bg-gradient-to-br ${character.avatarGradient} lg:min-h-[180px]`}
-          >
+          <div className={`relative min-h-[120px] overflow-hidden bg-gradient-to-br ${character.avatarGradient} sm:min-h-[135px] lg:min-h-[180px]`}>
             {character.imageSrc ? (
               <Image
                 alt={`Imagem de ${character.name}`}
@@ -106,15 +104,15 @@ export function PersonagemModal({
                 src={character.imageSrc}
               />
             ) : null}
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1a0a00]/78 via-[#1a0a00]/38 to-transparent p-6 text-white lg:p-8">
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#1a0a00]/78 via-[#1a0a00]/38 to-transparent p-4 text-white sm:p-6 lg:p-8">
               <p className="editorial-number text-xs uppercase text-white/70">{character.role}</p>
-              <h3 className="mt-2 text-4xl leading-none tracking-[0.05em] lg:text-5xl">{character.name}</h3>
-              <p className="mt-3 max-w-3xl text-sm leading-7 text-white/84 lg:text-base">{character.tagline}</p>
+              <h3 className="mt-2 text-3xl leading-none tracking-[0.05em] sm:text-4xl lg:text-5xl">{character.name}</h3>
+              <p className="mt-3 max-w-3xl text-sm leading-6 text-white/84 sm:leading-7 lg:text-base">{character.tagline}</p>
             </div>
           </div>
 
           <div className="flex min-h-0 flex-1 flex-col">
-            <div className="border-b border-ember/12 px-5 pb-4 pt-5 lg:px-6 lg:pt-6">
+            <div className="border-b border-ember/12 px-4 pb-4 pt-4 sm:px-5 sm:pt-5 lg:px-6 lg:pt-6">
               <div className="flex flex-wrap gap-2">
                 <TabButton active={tab === "resumo"} label="Resumo" onClick={() => setTab("resumo")} />
                 <TabButton active={tab === "historia"} label="Historia" onClick={() => setTab("historia")} />
@@ -122,7 +120,7 @@ export function PersonagemModal({
               </div>
             </div>
 
-            <div className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden px-5 py-5 lg:px-6 lg:py-6">
+            <div className="min-h-0 flex-1 overflow-y-auto overflow-x-hidden px-4 py-4 sm:px-5 sm:py-5 lg:px-6 lg:py-6">
               {tab === "resumo" ? (
                 <div className="space-y-6">
                   <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-4">

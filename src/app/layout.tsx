@@ -18,7 +18,12 @@ const bebasNeue = Bebas_Neue({
 export const metadata: Metadata = {
   title: "Otaku Scope",
   description:
-    "Mapa interativo de animes para entender histórias densas, relações, poderes e eventos sem se perder."
+    "Mapa interativo de animes para entender histórias densas, relações, poderes e eventos sem se perder.",
+  icons: {
+    icon: "/otakuscope.png",
+    shortcut: "/otakuscope.png",
+    apple: "/otakuscope.png"
+  }
 };
 
 export default function RootLayout({

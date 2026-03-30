@@ -35,7 +35,7 @@ export function AnimeDetailView({ anime }: { anime: AnimeContent }) {
       />
       <AnimeExplainerPanel anime={safeAnime} />
 
-      <div className="grid gap-8 xl:grid-cols-[minmax(0,1fr)_320px]">
+      <div className="grid gap-6 xl:grid-cols-[minmax(0,1fr)_320px] xl:gap-8">
         <div className="space-y-10">
           <section className="space-y-6">
             <SectionTitle

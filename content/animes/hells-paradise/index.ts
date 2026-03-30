@@ -13,7 +13,7 @@ export const meta: AnimeMeta = {
   status: "em-lancamento",
   releaseDay: "Catalogo em expansao",
   coverGradient: "from-[#fff7ef] via-[#ffd7c2] to-[#ff8a4c]",
-  coverImageSrc: "/covers/hells-paradise/card.svg",
+  coverImageSrc: "/covers/hells-paradise/card.jpg",
   accentColor: "#ff6b00",
   tags: ["Dark fantasy", "Acao", "Sobrenatural"],
   featuredCharacterSlugs: [],

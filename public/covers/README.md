@@ -4,9 +4,9 @@ Coloque aqui as imagens pequenas usadas nos cards da seção "Mapa rapido".
 
 Estrutura atual:
 
-- `public/covers/jujutsu-kaisen/card.svg`
-- `public/covers/gachiakuta/card.svg`
-- `public/covers/hells-paradise/card.svg`
+- `public/covers/jujutsu-kaisen/card.jpg`
+- `public/covers/gachiakuta/card.jpg`
+- `public/covers/hells-paradise/card.jpg`
 
 Se quiser trocar por imagem real:
 

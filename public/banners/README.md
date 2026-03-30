@@ -4,9 +4,9 @@ Cada anime da home pode ter sua propria pasta aqui.
 
 Estrutura atual:
 
-- `public/banners/jujutsu-kaisen/banner.svg`
-- `public/banners/gachiakuta/banner.svg`
-- `public/banners/hells-paradise/banner.svg`
+- `public/banners/jujutsu-kaisen/banner.jpg`
+- `public/banners/gachiakuta/banner.jpg`
+- `public/banners/hells-paradise/banner.jpg`
 
 Se quiser trocar por imagem real:
 

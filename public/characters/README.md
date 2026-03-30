@@ -2,9 +2,9 @@ Coloque aqui as imagens dos personagens usadas nas fichas e no grafo de relacoes
 
 Estrutura atual:
 
-- `/public/characters/jujutsu-kaisen/yuji-itadori.svg`
-- `/public/characters/jujutsu-kaisen/yuta-okkotsu.svg`
-- `/public/characters/jujutsu-kaisen/satoru-gojo.svg`
+- `/public/characters/jujutsu-kaisen/yuji-itadori.jpg`
+- `/public/characters/jujutsu-kaisen/yuta-okkotsu.webp`
+- `/public/characters/jujutsu-kaisen/satoru-gojo.jpg`
 - `/public/characters/jujutsu-kaisen/ryomen-sukuna.svg`
 - `/public/characters/jujutsu-kaisen/megumi-fushiguro.svg`
 - `/public/characters/jujutsu-kaisen/nobara-kugisaki.svg`

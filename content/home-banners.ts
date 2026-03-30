@@ -9,7 +9,7 @@ export const homeBanners: HomeBanner[] = [
       "Yuji Itadori cai no coração do mundo jujutsu depois de engolir um objeto amaldiçoado. A partir daí, cada luta vira um teste entre salvar pessoas, sobreviver ao peso das escolhas e não ser esmagado por um sistema cruel.",
     ctaLabel: "Clique aqui e explore o mapa",
     ctaHref: "/animes/jujutsu-kaisen",
-    imageSrc: "/banners/jujutsu-kaisen/banner.svg",
+    imageSrc: "/banners/jujutsu-kaisen/banner.jpg",
     imageAlt: "Banner de Jujutsu Kaisen",
     gradient: "from-[#fff4ea] via-[#ffd7bd] to-[#ff8a4c]"
   },
@@ -21,7 +21,7 @@ export const homeBanners: HomeBanner[] = [
       "Rudo é jogado no abismo e descobre um submundo brutal onde objetos descartados, monstros e desigualdade se misturam. A vibe é suja, agressiva e cheia de personalidade, daquele jeito que te puxa no primeiro impacto.",
     ctaLabel: "Clique aqui e prepare o terreno",
     ctaHref: "/animes/gachiakuta",
-    imageSrc: "/banners/gachiakuta/banner.svg",
+    imageSrc: "/banners/gachiakuta/banner.jpg",
     imageAlt: "Banner de Gachiakuta",
     gradient: "from-[#fff7ef] via-[#ffe4c8] to-[#ff9b52]"
   },
@@ -33,7 +33,7 @@ export const homeBanners: HomeBanner[] = [
       "Tanjiro entra na guerra contra os onis tentando salvar a irmã e preservar a parte humana que o mundo insiste em esmagar. É bonito, trágico e direto no coração quando quer apertar.",
     ctaLabel: "Clique aqui e entre na caçada",
     ctaHref: "/animes/demon-slayer",
-    imageSrc: "/banners/demon-slayer/banner.svg",
+    imageSrc: "/banners/demon-slayer/banner.jpg",
     imageAlt: "Banner de Demon Slayer",
     gradient: "from-[#fff6ef] via-[#ffd9c4] to-[#ff7440]"
   },
@@ -45,7 +45,7 @@ export const homeBanners: HomeBanner[] = [
       "Jinwoo começa no fundo da cadeia alimentar e vira a resposta mais assustadora para um mundo dominado por caçadores, dungeons e poder escalando sem pedir licença.",
     ctaLabel: "Clique aqui e acompanhe a subida",
     ctaHref: "/animes/solo-leveling",
-    imageSrc: "/banners/solo-leveling/banner.svg",
+    imageSrc: "/banners/solo-leveling/banner.jpg",
     imageAlt: "Banner de Solo Leveling",
     gradient: "from-[#f3f7ff] via-[#cad8ff] to-[#637dff]"
   },
@@ -57,7 +57,7 @@ export const homeBanners: HomeBanner[] = [
       "Denji só queria viver minimamente bem, mas acaba entrando num mundo onde demônios, trauma e manipulação se misturam numa história suja, triste e muito viva.",
     ctaLabel: "Clique aqui e puxe a corda",
     ctaHref: "/animes/chainsaw-man",
-    imageSrc: "/banners/chainsaw-man/banner.svg",
+    imageSrc: "/banners/chainsaw-man/banner.jpg",
     imageAlt: "Banner de Chainsaw Man",
     gradient: "from-[#fff8ec] via-[#ffd983] to-[#ff9d00]"
   },
@@ -69,7 +69,7 @@ export const homeBanners: HomeBanner[] = [
       "Gabimaru entra numa expedição em busca do elixir da imortalidade, mas encontra uma ilha onde beleza e horror andam de mãos dadas. É o tipo de anime que parece contemplativo por um segundo e brutal no seguinte.",
     ctaLabel: "Clique aqui e entre na ilha",
     ctaHref: "/animes/hells-paradise",
-    imageSrc: "/banners/hells-paradise/banner.svg",
+    imageSrc: "/banners/hells-paradise/banner.jpg",
     imageAlt: "Banner de Hell's Paradise",
     gradient: "from-[#fff9f2] via-[#ffd8c2] to-[#ff7a2f]"
   }

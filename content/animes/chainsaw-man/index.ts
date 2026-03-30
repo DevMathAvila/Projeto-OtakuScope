@@ -13,7 +13,7 @@ export const meta: AnimeMeta = {
   status: "em-lancamento",
   releaseDay: "Filme do arco Reze no horizonte",
   coverGradient: "from-[#fff8ec] via-[#ffd983] to-[#ff9d00]",
-  coverImageSrc: "/covers/chainsaw-man/card.svg",
+  coverImageSrc: "/covers/chainsaw-man/card.jpg",
   accentColor: "#ff9d00",
   tags: ["Acao", "Horror", "Caos"],
   featuredCharacterSlugs: ["denji", "makima", "power"],

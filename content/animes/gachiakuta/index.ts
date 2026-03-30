@@ -13,7 +13,7 @@ export const meta: AnimeMeta = {
   status: "em-lancamento",
   releaseDay: "Catalogo em expansao",
   coverGradient: "from-[#fff4ea] via-[#ffcfab] to-[#ff7a2f]",
-  coverImageSrc: "/covers/gachiakuta/card.svg",
+  coverImageSrc: "/covers/gachiakuta/card.jpg",
   accentColor: "#ff7a2f",
   tags: ["Shonen", "Acao", "Distopia"],
   featuredCharacterSlugs: [],

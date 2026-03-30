@@ -13,7 +13,7 @@ export const meta: AnimeMeta = {
   status: "em-lancamento",
   releaseDay: "Exploracao em alta",
   coverGradient: "from-[#eef8ff] via-[#bfe9ff] to-[#3db6ff]",
-  coverImageSrc: "/covers/shangri-la-frontier/card.svg",
+  coverImageSrc: "/covers/shangri-la-frontier/card.jpg",
   accentColor: "#3db6ff",
   tags: ["Aventura", "Game", "Acao"],
   featuredCharacterSlugs: ["sunraku", "arthur-pencilgon", "oisea"],

@@ -13,7 +13,7 @@ export const meta: AnimeMeta = {
   status: "em-lancamento",
   releaseDay: "Temporada 2 no radar dos fans",
   coverGradient: "from-[#f3f7ff] via-[#cad8ff] to-[#637dff]",
-  coverImageSrc: "/covers/solo-leveling/card.svg",
+  coverImageSrc: "/covers/solo-leveling/card.jpg",
   accentColor: "#637dff",
   tags: ["Acao", "Fantasia", "Dungeon"],
   featuredCharacterSlugs: ["sung-jinwoo", "cha-hae-in", "go-gunhee"],

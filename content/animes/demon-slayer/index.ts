@@ -13,7 +13,7 @@ export const meta: AnimeMeta = {
   status: "em-lancamento",
   releaseDay: "Arco do Castelo Infinito no radar",
   coverGradient: "from-[#fff6ef] via-[#ffd9c4] to-[#ff7440]",
-  coverImageSrc: "/covers/demon-slayer/card.svg",
+  coverImageSrc: "/covers/demon-slayer/card.jpg",
   accentColor: "#ff7440",
   tags: ["Shonen", "Acao", "Fantasia"],
   featuredCharacterSlugs: ["tanjiro-kamado", "nezuko-kamado", "giyu-tomioka"],

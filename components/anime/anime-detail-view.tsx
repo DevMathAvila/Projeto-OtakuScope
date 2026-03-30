@@ -75,7 +75,11 @@ export function AnimeDetailView({ anime }: { anime: AnimeContent }) {
               description="Nao e so lista de nome bonito. Aqui voce entende quem puxa a trama, quem quebra tudo e como as relacoes mudam o jogo."
             />
             {safeAnime.characters.length > 0 ? (
-              <PersonagemGrid characters={safeAnime.characters} relations={safeAnime.relations} />
+              <PersonagemGrid
+                animeSlug={safeAnime.meta.slug}
+                characters={safeAnime.characters}
+                relations={safeAnime.relations}
+              />
             ) : (
               <EmptyState
                 title="Personagens em preparo"

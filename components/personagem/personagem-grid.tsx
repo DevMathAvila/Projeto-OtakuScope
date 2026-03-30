@@ -9,10 +9,12 @@ import { PersonagemModal } from "@/components/personagem/personagem-modal";
 
 export function PersonagemGrid({
   characters,
-  relations
+  relations,
+  animeSlug
 }: {
   characters: Character[];
   relations: Relation[];
+  animeSlug?: string;
 }) {
   const { spoilerLevel } = useSpoilerLevel();
   const { selectedCharacter, setSelectedSlug } = usePersonagem(characters);
@@ -21,7 +23,12 @@ export function PersonagemGrid({
     <>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
         {characters.map((character) => (
-          <PersonagemCard key={character.slug} character={character} onSelect={setSelectedSlug} />
+          <PersonagemCard
+            key={character.slug}
+            character={character}
+            onSelect={setSelectedSlug}
+            variant={animeSlug === "jujutsu-kaisen" ? "jujutsu" : "default"}
+          />
         ))}
       </div>
 

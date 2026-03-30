@@ -19,10 +19,12 @@ export function PersonagemGrafo({
   const graphRef = useRef<any>(null);
   const imageCacheRef = useRef<Map<string, HTMLImageElement>>(new Map());
   const [graphWidth, setGraphWidth] = useState(900);
+  const isCompact = graphWidth < 640;
+  const graphHeight = isCompact ? 420 : graphWidth < 1024 ? 530 : 610;
 
   const graphData = useMemo(
     () => {
-      const orbitRadius = Math.max(340, characters.length * 28);
+      const orbitRadius = Math.max(isCompact ? 260 : 340, characters.length * (isCompact ? 22 : 28));
 
       return {
         nodes: characters.map((character, index) => {
@@ -45,7 +47,7 @@ export function PersonagemGrafo({
         }))
       };
     },
-    [characters, relations]
+    [characters, isCompact, relations]
   );
 
   useEffect(() => {
@@ -55,11 +57,11 @@ export function PersonagemGrafo({
       return;
     }
 
-    graph.d3Force("charge")?.strength(-650);
-    graph.d3Force("link")?.distance(285);
+    graph.d3Force("charge")?.strength(isCompact ? -380 : -520);
+    graph.d3Force("link")?.distance(isCompact ? 185 : 245);
     graph.d3Force("center", null);
-    graph.zoomToFit(450, 80);
-  }, [graphData]);
+    graph.zoomToFit(isCompact ? 320 : 420, isCompact ? 48 : 80);
+  }, [graphData, isCompact]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -84,25 +86,28 @@ export function PersonagemGrafo({
     <div ref={containerRef} className="panel h-[460px] overflow-hidden p-2 sm:h-[560px] sm:p-3 lg:h-[640px]">
       <ForceGraph2D
         ref={graphRef}
-        cooldownTicks={300}
+        cooldownTicks={isCompact ? 80 : 120}
         graphData={graphData}
-        height={graphWidth < 640 ? 430 : graphWidth < 1024 ? 530 : 610}
+        enableNodeDrag={false}
+        height={graphHeight}
         linkColor={() => "rgba(255,107,0,0.22)"}
-        linkDirectionalParticles={1}
-        linkLabel="label"
-        linkWidth={1.4}
-        warmupTicks={80}
+        linkDirectionalParticles={0}
+        linkWidth={isCompact ? 1 : 1.3}
+        warmupTicks={isCompact ? 10 : 24}
+        onEngineStop={() => {
+          graphRef.current?.pauseAnimation?.();
+        }}
         nodeCanvasObject={(node, ctx, globalScale) => {
-          const radius = 17;
+          const radius = isCompact ? 13 : 17;
           const label = String(node.name);
           const imageSrc =
             typeof node.imageSrc === "string" ? node.imageSrc : undefined;
-          const fontSize = 13 / globalScale;
+          const fontSize = (isCompact ? 10 : 13) / globalScale;
           ctx.font = `${fontSize}px sans-serif`;
           ctx.textAlign = "center";
           ctx.textBaseline = "top";
 
-          if (imageSrc) {
+          if (imageSrc && !isCompact) {
             let image = imageCacheRef.current.get(imageSrc);
 
             if (!image) {
@@ -145,7 +150,7 @@ export function PersonagemGrafo({
           ctx.stroke();
 
           ctx.fillStyle = "#2b1000";
-          ctx.fillText(label, node.x ?? 0, (node.y ?? 0) + radius + 10);
+          ctx.fillText(label, node.x ?? 0, (node.y ?? 0) + radius + (isCompact ? 8 : 10));
         }}
         nodeLabel="name"
         width={graphWidth}

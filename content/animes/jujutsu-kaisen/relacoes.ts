@@ -68,10 +68,10 @@ export const relations: Relation[] = [
     slug: "yuji-choso",
     from: "yuji-itadori",
     to: "choso",
-    type: "familia",
-    spoilerLevel: 2,
+    type: "aliado",
+    spoilerLevel: 1,
     summary:
-      "Choso chama Yuji de irmao porque os dois estao ligados pelo horror biologico deixado por Kenjaku e pelas Pinturas da Morte."
+      "A relacao dos dois sai de confronto para uma ligacao estranha e muito forte, daquelas que mudam o peso emocional do campo de batalha."
   },
   {
     slug: "yuji-mahito",

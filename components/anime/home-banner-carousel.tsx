@@ -69,7 +69,7 @@ export function HomeBannerCarousel({ banners }: { banners: HomeBanner[] }) {
 
   return (
     <section
-      className="relative left-1/2 w-screen -translate-x-1/2 overflow-hidden bg-white"
+      className="relative isolate w-screen overflow-hidden bg-white [margin-left:calc(50%-50vw)]"
       onTouchEnd={handleTouchEnd}
       onTouchStart={handleTouchStart}
     >

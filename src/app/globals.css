@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-body), sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(255, 122, 47, 0.14), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(255, 107, 0, 0.12), transparent 24%),
+    linear-gradient(180deg, #ffffff 0%, #fffaf3 56%, #fff1e3 100%);
+  color: #2b1000;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(255, 107, 0, 0.2);
+  color: #2b1000;
+}
+
+.panel {
+  @apply border border-ember/20 bg-panel shadow-card;
+  border-radius: 28px 28px 28px 10px;
+  position: relative;
+}
+
+.panel::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 22px;
+  height: 22px;
+  border-top: 1px solid rgba(255, 107, 0, 0.22);
+  border-right: 1px solid rgba(255, 107, 0, 0.22);
+  pointer-events: none;
+}
+
+.grid-fade {
+  background-size: 28px 28px;
+}
+
+.pattern-asanoha {
+  background-size: 28px 28px;
+}
+
+.stamp-cut {
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+}
+
+.editorial-number {
+  font-family: var(--font-display), sans-serif;
+  letter-spacing: 0.14em;
+}

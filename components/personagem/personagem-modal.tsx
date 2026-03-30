@@ -101,6 +101,7 @@ export function PersonagemModal({
                 alt={`Imagem de ${character.name}`}
                 className="object-cover"
                 fill
+                quality={92}
                 sizes="100vw"
                 src={character.imageSrc}
               />

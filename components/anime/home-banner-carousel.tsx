@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 
 export function HomeBannerCarousel({ banners }: { banners: HomeBanner[] }) {
   const [activeIndex, setActiveIndex] = useState(0);
+  const [isCompact, setIsCompact] = useState(false);
   const [touchStartX, setTouchStartX] = useState<number | null>(null);
 
   const activeBanner = useMemo(() => banners[activeIndex], [activeIndex, banners]);
@@ -39,6 +40,17 @@ export function HomeBannerCarousel({ banners }: { banners: HomeBanner[] }) {
       window.removeEventListener("keydown", handleKeyDown);
     };
   });
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(max-width: 767px)");
+    const update = () => setIsCompact(mediaQuery.matches);
+    update();
+    mediaQuery.addEventListener("change", update);
+
+    return () => {
+      mediaQuery.removeEventListener("change", update);
+    };
+  }, []);
 
   const handleTouchStart = (event: React.TouchEvent<HTMLDivElement>) => {
     setTouchStartX(event.touches[0]?.clientX ?? null);
@@ -87,14 +99,28 @@ export function HomeBannerCarousel({ banners }: { banners: HomeBanner[] }) {
       />
 
       <div className="absolute inset-0">
-        <Image
-          alt={activeBanner.imageAlt}
-          className="object-cover object-center"
-          fill
-          priority
-          sizes="100vw"
-          src={activeBanner.imageSrc}
-        />
+        {banners.map((banner, index) => {
+          const bannerImageSrc = isCompact ? banner.imageSrcMobile ?? banner.imageSrc : banner.imageSrc;
+          const imagePosition = isCompact
+            ? banner.imagePositionMobile ?? banner.imagePosition ?? "center center"
+            : banner.imagePosition ?? "center center";
+
+          return (
+            <Image
+              key={`${banner.slug}-${isCompact ? "mobile" : "desktop"}`}
+              alt={banner.imageAlt}
+              className={`object-cover transition-opacity duration-300 ${
+                activeIndex === index ? "opacity-100" : "opacity-0"
+              }`}
+              fill
+              priority={index === 0}
+              sizes="100vw"
+              quality={95}
+              src={bannerImageSrc}
+              style={{ objectPosition: imagePosition }}
+            />
+          );
+        })}
       </div>
       <div className={cn("absolute inset-0 bg-gradient-to-br opacity-55 mix-blend-multiply", activeBanner.gradient)} />
       <div className="absolute inset-0 bg-[linear-gradient(90deg,_rgba(26,10,0,0.86)_0%,_rgba(26,10,0,0.68)_34%,_rgba(26,10,0,0.22)_64%,_rgba(26,10,0,0.34)_100%)]" />

@@ -25,6 +25,7 @@ export function BlackmatPicksSection() {
                   alt={`Banner de ${pick.title}`}
                   className="object-cover"
                   fill
+                  quality={92}
                   sizes="(max-width: 1024px) 100vw, 33vw"
                   src={pick.imageSrc}
                 />

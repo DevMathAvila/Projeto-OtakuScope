@@ -43,8 +43,11 @@ export type HomeBanner = {
   ctaLabel: string;
   ctaHref: string;
   imageSrc: string;
+  imageSrcMobile?: string;
   imageAlt: string;
   gradient: string;
+  imagePosition?: string;
+  imagePositionMobile?: string;
 };
 
 export type Arc = {

@@ -10,8 +10,11 @@ export const homeBanners: HomeBanner[] = [
     ctaLabel: "Clique aqui e explore o mapa",
     ctaHref: "/animes/jujutsu-kaisen",
     imageSrc: "/banners/jujutsu-kaisen/banner.jpg",
+    imageSrcMobile: "/banners/jujutsu-kaisen/banner-mobile.jpg",
     imageAlt: "Banner de Jujutsu Kaisen",
-    gradient: "from-[#fff4ea] via-[#ffd7bd] to-[#ff8a4c]"
+    gradient: "from-[#fff4ea] via-[#ffd7bd] to-[#ff8a4c]",
+    imagePosition: "center center",
+    imagePositionMobile: "center center"
   },
   {
     slug: "gachiakuta",
@@ -22,8 +25,11 @@ export const homeBanners: HomeBanner[] = [
     ctaLabel: "Clique aqui e prepare o terreno",
     ctaHref: "/animes/gachiakuta",
     imageSrc: "/banners/gachiakuta/banner.jpg",
+    imageSrcMobile: "/banners/gachiakuta/banner-mobile.jpg",
     imageAlt: "Banner de Gachiakuta",
-    gradient: "from-[#fff7ef] via-[#ffe4c8] to-[#ff9b52]"
+    gradient: "from-[#fff7ef] via-[#ffe4c8] to-[#ff9b52]",
+    imagePosition: "center center",
+    imagePositionMobile: "center center"
   },
   {
     slug: "demon-slayer",
@@ -34,8 +40,11 @@ export const homeBanners: HomeBanner[] = [
     ctaLabel: "Clique aqui e entre na caçada",
     ctaHref: "/animes/demon-slayer",
     imageSrc: "/banners/demon-slayer/banner.jpg",
+    imageSrcMobile: "/banners/demon-slayer/banner-mobile.jpg",
     imageAlt: "Banner de Demon Slayer",
-    gradient: "from-[#fff6ef] via-[#ffd9c4] to-[#ff7440]"
+    gradient: "from-[#fff6ef] via-[#ffd9c4] to-[#ff7440]",
+    imagePosition: "center center",
+    imagePositionMobile: "center center"
   },
   {
     slug: "solo-leveling",
@@ -46,8 +55,11 @@ export const homeBanners: HomeBanner[] = [
     ctaLabel: "Clique aqui e acompanhe a subida",
     ctaHref: "/animes/solo-leveling",
     imageSrc: "/banners/solo-leveling/banner.jpg",
+    imageSrcMobile: "/banners/solo-leveling/banner-mobile.jpg",
     imageAlt: "Banner de Solo Leveling",
-    gradient: "from-[#f3f7ff] via-[#cad8ff] to-[#637dff]"
+    gradient: "from-[#f3f7ff] via-[#cad8ff] to-[#637dff]",
+    imagePosition: "center center",
+    imagePositionMobile: "center center"
   },
   {
     slug: "chainsaw-man",
@@ -58,8 +70,11 @@ export const homeBanners: HomeBanner[] = [
     ctaLabel: "Clique aqui e puxe a corda",
     ctaHref: "/animes/chainsaw-man",
     imageSrc: "/banners/chainsaw-man/banner.jpg",
+    imageSrcMobile: "/banners/chainsaw-man/banner-mobile.jpg",
     imageAlt: "Banner de Chainsaw Man",
-    gradient: "from-[#fff8ec] via-[#ffd983] to-[#ff9d00]"
+    gradient: "from-[#fff8ec] via-[#ffd983] to-[#ff9d00]",
+    imagePosition: "center center",
+    imagePositionMobile: "center center"
   },
   {
     slug: "hells-paradise",
@@ -70,7 +85,10 @@ export const homeBanners: HomeBanner[] = [
     ctaLabel: "Clique aqui e entre na ilha",
     ctaHref: "/animes/hells-paradise",
     imageSrc: "/banners/hells-paradise/banner.jpg",
+    imageSrcMobile: "/banners/hells-paradise/banner-mobile.jpg",
     imageAlt: "Banner de Hell's Paradise",
-    gradient: "from-[#fff9f2] via-[#ffd8c2] to-[#ff7a2f]"
+    gradient: "from-[#fff9f2] via-[#ffd8c2] to-[#ff7a2f]",
+    imagePosition: "center center",
+    imagePositionMobile: "center center"
   }
 ];

@@ -232,6 +232,7 @@ function MentionCard({ character }: { character: Character }) {
             alt={`Imagem de ${character.name}`}
             className="object-cover"
             fill
+            quality={90}
             sizes="320px"
             src={character.imageSrc}
           />

@@ -10,7 +10,7 @@ export const characters: Character[] = [
     role: "Protagonista e receptaculo de Sukuna",
     spoilerLevel: 0,
     avatarGradient: "from-[#ff9259] to-[#f44336]",
-    imageSrc: `${imageBase}/yuji-itadori.jpg`,
+    imageSrc: `${imageBase}/yuji-itadori.svg`,
     tagline:
       "O garoto que queria salvar pessoas e acabou virando o ponto de colisao entre maldicoes, culpa e humanidade.",
     story: [
@@ -75,7 +75,7 @@ export const characters: Character[] = [
     role: "Feiticeiro especial",
     spoilerLevel: 1,
     avatarGradient: "from-[#b4f1ff] to-[#3b82f6]",
-    imageSrc: `${imageBase}/yuta-okkotsu.webp`,
+    imageSrc: `${imageBase}/yuta-okkotsu.svg`,
     tagline:
       "O cara quieto que parece suave ate voce lembrar que ele esta entre os monstros bons mais perigosos da obra.",
     story: [
@@ -133,7 +133,7 @@ export const characters: Character[] = [
     role: "Professor e pilar do sistema",
     spoilerLevel: 0,
     avatarGradient: "from-[#87e3ff] to-[#3b82f6]",
-    imageSrc: `${imageBase}/satoru-gojo.jpg`,
+    imageSrc: `${imageBase}/satoru-gojo.svg`,
     tagline:
       "Parece brincadeira ambulante, mas a existencia dele obriga o mundo inteiro a jogar em volta da sua sombra.",
     story: [

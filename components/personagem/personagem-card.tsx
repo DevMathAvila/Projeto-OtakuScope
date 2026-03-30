@@ -34,7 +34,8 @@ export function PersonagemCard({
             alt={`Imagem de ${character.name}`}
             className="object-cover transition duration-300 group-hover:scale-[1.04]"
             fill
-            sizes="(max-width: 768px) 50vw, (max-width: 1280px) 33vw, 20vw"
+            quality={92}
+            sizes="(max-width: 640px) 46vw, (max-width: 1024px) 30vw, (max-width: 1536px) 18vw, 280px"
             src={character.imageSrc}
           />
         ) : null}

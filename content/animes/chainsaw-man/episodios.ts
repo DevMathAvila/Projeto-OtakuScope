@@ -18,8 +18,10 @@ export const episodes: Episode[] = [
     arcSlug: "seguranca-publica",
     spoilerLevel: 1,
     summary: "A serie mostra que o caos dela nao e pose. Quando decide machucar, machuca de verdade.",
-    analysis: "Chainsaw Man usa ruptura brusca para provar que ninguem esta seguro so porque a cena parecia leve antes.",
-    futureImpact: "Muda o senso de risco e bagunca a leitura de quem vai sair inteiro disso."
+    analysis:
+      "Chainsaw Man usa ruptura brusca para provar que ninguém está seguro só porque a cena parecia leve antes. O episódio mexe com emboscada, morte repentina, personagens caindo em sequência, outros sobrevivendo por pouco e uma cidade que continua funcionando como se o horror fosse rotina de expediente.",
+    futureImpact:
+      "Muda o senso de risco, bagunça a leitura de quem vai sair inteiro disso e deixa a Segurança Pública emocionalmente esgarçada. Depois daqui, cada aproximação de perigo parece realmente final."
   },
   {
     slug: "ep-12-katana-vs-chainsaw",
@@ -28,7 +30,9 @@ export const episodes: Episode[] = [
     arcSlug: "katana-man",
     spoilerLevel: 1,
     summary: "A temporada fecha com catarse brutal, amizade torta e a sensacao de que os buracos emocionais so cresceram.",
-    analysis: "Mesmo no fim da temporada, Chainsaw Man nao entrega conforto limpo. So entrega movimento.",
-    futureImpact: "Deixa a porta pronta para arcos ainda mais estranhos e dolorosos."
+    analysis:
+      "Mesmo no fim da temporada, Chainsaw Man não entrega conforto limpo. Só entrega movimento. O duelo principal fecha uma conta imediata, mas não ressuscita quem se foi, não limpa a podridão da organização e ainda deixa Denji, Aki e Power parecendo mais unidos e mais feridos ao mesmo tempo.",
+    futureImpact:
+      "Deixa a porta pronta para arcos ainda mais estranhos e dolorosos. O trio central sai vivo, mas a história deixa claro que sobreviver não é o mesmo que sair bem."
   }
 ];

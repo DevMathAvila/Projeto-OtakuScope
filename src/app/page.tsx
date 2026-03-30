@@ -21,7 +21,7 @@ export default function HomePage() {
       <section className="space-y-8">
         <SectionTitle
           eyebrow="Mapa rapido"
-          title="Entender anime denso nao precisa parecer prova surpresa"
+          title="Achar o resumo do seu anime preferido nunca foi tão fácil."
           description="Otaku Scope organiza o caos em camadas: historia, personagens, linha do tempo, poderes e detalhes escondidos. Se uma parte te confundiu, a ideia aqui e destrinchar sem matar a emoção."
         />
 

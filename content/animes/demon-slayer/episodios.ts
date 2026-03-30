@@ -21,11 +21,11 @@ export const episodes: Episode[] = [
     arcSlug: "trem-infinito",
     spoilerLevel: 1,
     summary:
-      "O arco do Trem Infinito fecha com um golpe emocional enorme e muda o senso de custo da obra.",
+      "O arco do Trem Infinito fecha com um golpe emocional enorme e muda o senso de custo da obra. O trem é salvo, passageiros sobrevivem ao pior da noite, mas a vitória sai amarga porque a linha entre proteger pessoas e pagar caro por isso fica dolorosamente clara.",
     analysis:
-      "Demon Slayer entende bem quando usar espetaculo e quando afundar a faca no luto. Esse episodio faz as duas coisas.",
+      "Demon Slayer entende bem quando usar espetáculo e quando afundar a faca no luto. Esse episódio faz as duas coisas: entrega duelo memorável, confirma uma perda que marca todo o elenco e deixa Tanjiro, Inosuke e Zenitsu encarando um mundo onde os Hashira também podem cair.",
     futureImpact:
-      "Tanjiro amadurece na marra e a luta contra Muzan deixa de ser abstrata."
+      "Tanjiro amadurece na marra, o vazio deixado pela morte reverbera no grupo e a luta contra Muzan deixa de ser abstrata. Depois daqui, a guerra contra os onis parece muito menos romântica e muito mais inevitável."
   },
   {
     slug: "ep-63-reunion",
@@ -34,10 +34,10 @@ export const episodes: Episode[] = [
     arcSlug: "treinamento-hashira",
     spoilerLevel: 2,
     summary:
-      "O treinamento reforca corpo, tecnica e o clima de reta final para o confronto contra Muzan.",
+      "O treinamento reforça corpo, técnica e o clima de reta final para o confronto contra Muzan. Ninguém morre aqui, mas o episódio é importante porque mostra quem chegou quebrado, quem continua inteiro por fora e ferido por dentro, e como o país está respirando antes de mergulhar numa guerra sem volta.",
     analysis:
-      "Nao e um episodio de choque puro. E preparacao, convivencia e pressao acumulando ate ficar impossivel fugir do fim.",
+      "Não é um episódio de choque puro. É preparação, convivência e pressão acumulando até ficar impossível fugir do fim. O treino reaproxima personagens, reorganiza a hierarquia dos caçadores e reforça o sentimento de que a cidade e o mundo ao redor ainda estão em pé, mas por muito pouco.",
     futureImpact:
-      "Deixa o elenco alinhado para o mergulho no Castelo Infinito."
+      "Deixa o elenco alinhado para o mergulho no Castelo Infinito. Mais do que força física, ele prepara a história para um momento em que morte, separação e destruição vão chegar em cadeia."
   }
 ];

@@ -109,7 +109,7 @@ export function Header() {
           <button
             aria-expanded={isMobileMenuOpen}
             aria-label="Abrir menu"
-            className="stamp-cut flex h-11 w-11 items-center justify-center border border-ember/20 bg-white text-xl text-ink md:hidden"
+            className="stamp-cut flex h-12 w-12 shrink-0 items-center justify-center border border-ember/20 bg-white text-[1.35rem] text-ink shadow-[0_10px_24px_rgba(26,10,0,0.08)] transition duration-200 hover:border-ember/40 hover:text-ember md:hidden"
             onClick={() => setIsMobileMenuOpen((current) => !current)}
             type="button"
           >
@@ -128,10 +128,25 @@ export function Header() {
 
       <aside
         className={cn(
-          "fixed inset-y-0 right-0 z-[60] flex w-[min(92vw,360px)] flex-col gap-6 border-l border-ember/15 bg-[rgba(255,252,247,0.98)] px-5 pb-6 pt-24 shadow-[0_20px_60px_rgba(26,10,0,0.18)] transition duration-300 md:hidden",
+          "fixed inset-y-0 right-0 z-[60] flex w-[min(90vw,360px)] flex-col gap-6 border-l border-ember/15 bg-[rgba(255,252,247,0.98)] px-5 pb-6 pt-6 shadow-[0_20px_60px_rgba(26,10,0,0.18)] transition duration-300 md:hidden",
           isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
         )}
       >
+        <div className="flex items-start justify-between gap-4">
+          <div className="space-y-1">
+            <p className="editorial-number text-[10px] uppercase text-ink/42">Navegacao</p>
+            <p className="text-lg tracking-[0.05em] text-ink">Menu do Otaku Scope</p>
+          </div>
+          <button
+            aria-label="Fechar menu"
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-ember/15 bg-white text-xl text-ink transition duration-200 hover:border-ember/35 hover:text-ember"
+            onClick={() => setIsMobileMenuOpen(false)}
+            type="button"
+          >
+            ×
+          </button>
+        </div>
+
         <nav className="flex flex-col gap-2">
           {navItems.map((item) => (
             <Link

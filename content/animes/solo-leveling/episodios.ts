@@ -17,9 +17,12 @@ export const episodes: Episode[] = [
     title: "Arise",
     arcSlug: "ascensao-das-sombras",
     spoilerLevel: 1,
-    summary: "O momento em que o nome da obra deixa de ser so promessa e vira identidade de combate.",
-    analysis: "A palavra-chave e menos pose do que rito de passagem.",
-    futureImpact: "Define a assinatura mais iconica do Jinwoo."
+    summary:
+      "O momento em que o nome da obra deixa de ser só promessa e vira identidade de combate. O episódio transforma campo de batalha em demonstração de poder, deixa cadáver, medo e choque no ar e muda a forma como aliados, inimigos e o próprio público olham para Jinwoo.",
+    analysis:
+      "A palavra-chave é menos pose do que rito de passagem. O mais importante não é só o espetáculo visual, mas o fato de Jinwoo cruzar um limite ético e simbólico: ele deixa de ser o homem que sobrevive e vira o homem que passa a comandar a morte em campo.",
+    futureImpact:
+      "Define a assinatura mais icônica do Jinwoo e empurra a série para uma fase em que a escala de poder começa a afetar o mundo ao redor, não só dungeons isoladas."
   },
   {
     slug: "ep-25-on-to-the-next-target",
@@ -27,8 +30,11 @@ export const episodes: Episode[] = [
     title: "Rumo ao proximo alvo",
     arcSlug: "ameaca-global",
     spoilerLevel: 2,
-    summary: "A temporada mais recente fecha com Jinwoo maior, mais sombrio e bem menos contido do que no inicio.",
-    analysis: "Solo Leveling entrega aqui a sensacao de escala que os leitores esperavam.",
-    futureImpact: "Empurra a historia para conflitos muito mais amplos do que simples dungeon clear."
+    summary:
+      "A temporada mais recente fecha com Jinwoo maior, mais sombrio e bem menos contido do que no início. O episódio trabalha aftermath, destruição, quem ficou de pé, quem saiu traumatizado, quem continua sendo ameaça e como a escala da crise já não cabe mais em incidente local.",
+    analysis:
+      "Solo Leveling entrega aqui a sensação de escala que os leitores esperavam. O peso não está só em vencer, mas em como a vitória transforma a cidade, o equilíbrio de poder e a percepção internacional sobre o que Jinwoo virou.",
+    futureImpact:
+      "Empurra a história para conflitos muito mais amplos do que simples dungeon clear. Depois daqui, cada movimento do protagonista parece capaz de alterar o mundo inteiro."
   }
 ];

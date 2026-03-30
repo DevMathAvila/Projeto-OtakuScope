@@ -1,7 +1,8 @@
 import { animeCollection } from "@/content/animes";
+import { announcements } from "@/content/announcements";
 import { blackmatPicks } from "@/content/blackmat-picks";
 import { weeklyUpdates } from "@/content/weekly-updates";
-import type { WeeklyUpdate } from "@/content/tipos";
+import type { Announcement, AnnouncementCategory, WeeklyUpdate } from "@/content/tipos";
 
 export function getBlackmatPicks() {
   return blackmatPicks.map((pick) => ({
@@ -59,4 +60,43 @@ export function formatUpdateDateTime(value: string) {
     hour: "2-digit",
     minute: "2-digit"
   }).format(date);
+}
+
+export function getAnnouncements() {
+  const latestWeeklyUpdate = getWeeklyUpdates()[0];
+  const staticAnnouncements = announcements.filter((item) => item.category !== "weekly");
+  const generatedAnnouncements = latestWeeklyUpdate
+    ? [
+        {
+          id: `weekly-${latestWeeklyUpdate.slug}`,
+          category: "weekly" as const,
+          eyebrow: "Atualizacao da semana",
+          title: latestWeeklyUpdate.title,
+          summary: latestWeeklyUpdate.summary,
+          content: latestWeeklyUpdate.content,
+          href: "/atualizacoes",
+          ctaLabel: "Ver atualizacoes",
+          publishedAt: latestWeeklyUpdate.publishedAt
+        }
+      ]
+    : [];
+
+  return [...staticAnnouncements, ...generatedAnnouncements].sort(
+    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  );
+}
+
+export function getLatestAnnouncementsByCategory() {
+  const ordered = getAnnouncements();
+  const latestByCategory = new Map<AnnouncementCategory, Announcement>();
+
+  for (const item of ordered) {
+    if (!latestByCategory.has(item.category)) {
+      latestByCategory.set(item.category, item);
+    }
+  }
+
+  return Array.from(latestByCategory.values()).sort(
+    (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
+  );
 }

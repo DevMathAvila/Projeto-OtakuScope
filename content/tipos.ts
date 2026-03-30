@@ -171,3 +171,17 @@ export type WeeklyUpdate = {
   isFeatured?: boolean;
   tags: string[];
 };
+
+export type AnnouncementCategory = "spotlight" | "weekly" | "off-radar";
+
+export type Announcement = {
+  id: string;
+  category: AnnouncementCategory;
+  title: string;
+  eyebrow: string;
+  summary: string;
+  content: string;
+  href?: string;
+  ctaLabel?: string;
+  publishedAt: string;
+};

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bebas_Neue, Noto_Sans_JP } from "next/font/google";
 import "@/app/globals.css";
 import { SpoilerProvider } from "@/components/layout/spoiler-provider";
@@ -24,6 +24,12 @@ export const metadata: Metadata = {
     shortcut: "/otakuscope.png",
     apple: "/otakuscope.png"
   }
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover"
 };
 
 export default function RootLayout({

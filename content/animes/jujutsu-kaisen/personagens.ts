@@ -10,7 +10,7 @@ export const characters: Character[] = [
     role: "Protagonista e receptaculo de Sukuna",
     spoilerLevel: 0,
     avatarGradient: "from-[#ff9259] to-[#f44336]",
-    imageSrc: `${imageBase}/yuji-itadori.svg`,
+    imageSrc: `${imageBase}/yuji-itadori.jpg`,
     tagline:
       "O garoto que queria salvar pessoas e acabou virando o ponto de colisao entre maldicoes, culpa e humanidade.",
     story: [
@@ -75,7 +75,7 @@ export const characters: Character[] = [
     role: "Feiticeiro especial",
     spoilerLevel: 1,
     avatarGradient: "from-[#b4f1ff] to-[#3b82f6]",
-    imageSrc: `${imageBase}/yuta-okkotsu.svg`,
+    imageSrc: `${imageBase}/yuta-okkotsu.jpg`,
     tagline:
       "O cara quieto que parece suave ate voce lembrar que ele esta entre os monstros bons mais perigosos da obra.",
     story: [
@@ -133,7 +133,7 @@ export const characters: Character[] = [
     role: "Professor e pilar do sistema",
     spoilerLevel: 0,
     avatarGradient: "from-[#87e3ff] to-[#3b82f6]",
-    imageSrc: `${imageBase}/satoru-gojo.svg`,
+    imageSrc: `${imageBase}/satoru-gojo.jpg`,
     tagline:
       "Parece brincadeira ambulante, mas a existencia dele obriga o mundo inteiro a jogar em volta da sua sombra.",
     story: [
@@ -196,7 +196,7 @@ export const characters: Character[] = [
     role: "Rei das maldicoes",
     spoilerLevel: 0,
     avatarGradient: "from-[#7f1d1d] to-[#111827]",
-    imageSrc: `${imageBase}/ryomen-sukuna.svg`,
+    imageSrc: `${imageBase}/ryomen-sukuna.jpg`,
     tagline:
       "Nao e so o monstro dentro do heroi. E a lembranca de que poder absoluto nao negocia com empatia nenhuma.",
     story: [
@@ -248,7 +248,7 @@ export const characters: Character[] = [
     role: "Arquiteto do caos e manipulador central",
     spoilerLevel: 2,
     avatarGradient: "from-[#6d28d9] to-[#111827]",
-    imageSrc: `${imageBase}/kenjaku.svg`,
+    imageSrc: `${imageBase}/kenjaku.webp`,
     tagline:
       "Kenjaku nao entra na historia para causar bagunca aleatoria. Ele entra para mover eras inteiras como se o mundo fosse experimento dele.",
     story: [
@@ -316,7 +316,7 @@ export const characters: Character[] = [
     role: "Serva ancestral de Sukuna",
     spoilerLevel: 2,
     avatarGradient: "from-[#dbeafe] to-[#1d4ed8]",
-    imageSrc: `${imageBase}/uraume.svg`,
+    imageSrc: `${imageBase}/uraume.jpg`,
     tagline:
       "Uraume entra fria, elegante e letal. Toda cena dela passa a sensacao de alguem que ja escolheu de vez a quem pertence.",
     story: [
@@ -370,7 +370,7 @@ export const characters: Character[] = [
     role: "Feiticeiro estrategista",
     spoilerLevel: 0,
     avatarGradient: "from-[#1d4ed8] to-[#111827]",
-    imageSrc: `${imageBase}/megumi-fushiguro.svg`,
+    imageSrc: `${imageBase}/megumi-fushiguro.jpg`,
     tagline:
       "O cara quieto que parece frio, mas vive fazendo escolhas morais muito mais emocionais do que admite.",
     story: [
@@ -422,7 +422,7 @@ export const characters: Character[] = [
     role: "Feiticeira ofensiva",
     spoilerLevel: 0,
     avatarGradient: "from-[#f472b6] to-[#7c3aed]",
-    imageSrc: `${imageBase}/nobara-kugisaki.svg`,
+    imageSrc: `${imageBase}/nobara-kugisaki.jpg`,
     tagline:
       "Nobara ocupa a cena sem pedir licenca. Quando ela aparece, a energia muda na hora.",
     story: [
@@ -472,7 +472,7 @@ export const characters: Character[] = [
     role: "Veterano rebelde",
     spoilerLevel: 2,
     avatarGradient: "from-[#ff8f3f] to-[#7c2d12]",
-    imageSrc: `${imageBase}/kinji-hakari.svg`,
+    imageSrc: `${imageBase}/kinji-hakari.png`,
     tagline:
       "Hakari luta como se cada combate fosse uma aposta absurda que ele ja decidiu ganhar no carisma e na loucura.",
     story: [
@@ -507,7 +507,7 @@ export const characters: Character[] = [
     role: "Ex-feiticeiro e antagonista ideologico",
     spoilerLevel: 2,
     avatarGradient: "from-[#14532d] to-[#0f172a]",
-    imageSrc: `${imageBase}/suguru-geto.svg`,
+    imageSrc: `${imageBase}/suguru-geto.jpg`,
     tagline:
       "Mais do que inimigo, ele e a lembranca viva de que um ideal bonito pode apodrecer junto com a dor.",
     story: [
@@ -551,7 +551,7 @@ export const characters: Character[] = [
     role: "Aliado brutalmente carismatico",
     spoilerLevel: 1,
     avatarGradient: "from-[#ffb347] to-[#b45309]",
-    imageSrc: `${imageBase}/aoi-todo.svg`,
+    imageSrc: `${imageBase}/aoi-todo.jpg`,
     tagline:
       "Todo e o caos util em forma humana. Entra gritando e sai deixando o Yuji mais forte.",
     story: [
@@ -585,7 +585,7 @@ export const characters: Character[] = [
     role: "Feiticeira e ruptura do clã Zenin",
     spoilerLevel: 1,
     avatarGradient: "from-[#16a34a] to-[#14532d]",
-    imageSrc: `${imageBase}/maki-zenin.svg`,
+    imageSrc: `${imageBase}/maki-zenin.jpg`,
     tagline:
       "Maki e a resposta furiosa de alguem que cansou de pedir espaco para um sistema que nasceu para humilhar ela.",
     story: [
@@ -635,7 +635,7 @@ export const characters: Character[] = [
     role: "Feiticeiro da fala amaldicoada",
     spoilerLevel: 1,
     avatarGradient: "from-[#d1fae5] to-[#047857]",
-    imageSrc: `${imageBase}/toge-inumaki.svg`,
+    imageSrc: `${imageBase}/toge-inumaki.jpg`,
     tagline:
       "Fala pouco porque cada palavra tem peso literal. Em Jujutsu, silencio as vezes e responsabilidade.",
     story: [
@@ -669,7 +669,7 @@ export const characters: Character[] = [
     role: "Mentor pragmatico",
     spoilerLevel: 1,
     avatarGradient: "from-[#f8d58b] to-[#9a6700]",
-    imageSrc: `${imageBase}/kento-nanami.svg`,
+    imageSrc: `${imageBase}/kento-nanami.jpg`,
     tagline:
       "Nanami e o adulto funcional num mundo que vive obrigando adultos a falhar com os mais novos.",
     story: [
@@ -718,7 +718,7 @@ export const characters: Character[] = [
     role: "Pintura da Morte e aliado improvavel",
     spoilerLevel: 1,
     avatarGradient: "from-[#ef4444] to-[#7f1d1d]",
-    imageSrc: `${imageBase}/choso.svg`,
+    imageSrc: `${imageBase}/choso.jpg`,
     tagline:
       "Choso comeca como inimigo e vira uma das ligacoes emocionais mais estranhas e mais sinceras do Yuji.",
     story: [
@@ -757,7 +757,7 @@ export const characters: Character[] = [
     role: "Herdeiro do clã Kamo",
     spoilerLevel: 1,
     avatarGradient: "from-[#dc2626] to-[#450a0a]",
-    imageSrc: `${imageBase}/noritoshi-kamo.svg`,
+    imageSrc: `${imageBase}/noritoshi-kamo.jpg`,
     tagline:
       "Kamo e o cara que parece puro protocolo no inicio, mas aos poucos mostra o peso de viver preso ao nome da familia.",
     story: [
@@ -795,7 +795,7 @@ export const characters: Character[] = [
     role: "Maldicao antagonista",
     spoilerLevel: 1,
     avatarGradient: "from-[#94a3b8] to-[#1e293b]",
-    imageSrc: `${imageBase}/mahito.svg`,
+    imageSrc: `${imageBase}/mahito.jpg`,
     tagline:
       "Mahito e o inimigo que mais sabe apertar ferida humana. Ele nao quer so matar; quer deformar por dentro.",
     story: [
@@ -833,7 +833,7 @@ export const characters: Character[] = [
     role: "Maldicao especial vulcanica",
     spoilerLevel: 1,
     avatarGradient: "from-[#fb923c] to-[#7c2d12]",
-    imageSrc: `${imageBase}/jogo.svg`,
+    imageSrc: `${imageBase}/jogo.jpg`,
     tagline:
       "Jogo parece so um vulcao ambulante irritado, mas ele e uma das pecas que melhor mostram o orgulho, a revolta e a ilusao de grandeza do lado das maldicoes.",
     story: [
@@ -908,7 +908,7 @@ export const characters: Character[] = [
     role: "Feiticeira de Kyoto",
     spoilerLevel: 1,
     avatarGradient: "from-[#f9a8d4] to-[#ec4899]",
-    imageSrc: `${imageBase}/momo-nishimiya.svg`,
+    imageSrc: `${imageBase}/momo-nishimiya.jpg`,
     tagline:
       "Momo parece suporte discreto, mas ajuda a revelar como o sistema trata as mulheres dentro do mundo jujutsu.",
     story: [
@@ -941,7 +941,7 @@ export const characters: Character[] = [
     role: "Feiticeira do clã Zenin",
     spoilerLevel: 1,
     avatarGradient: "from-[#fb7185] to-[#881337]",
-    imageSrc: `${imageBase}/mai-zenin.svg`,
+    imageSrc: `${imageBase}/mai-zenin.jpg`,
     tagline:
       "Mai e uma personagem feita de ressentimento, dor e tudo aquilo que o clã Zenin cobra sem nunca acolher.",
     story: [
@@ -984,7 +984,7 @@ export const characters: Character[] = [
     role: "Assassino e fantasma do passado",
     spoilerLevel: 2,
     avatarGradient: "from-[#4b5563] to-[#111827]",
-    imageSrc: `${imageBase}/toji-fushiguro.svg`,
+    imageSrc: `${imageBase}/toji-fushiguro.png`,
     tagline:
       "Toji aparece pouco, mas cada aparicao dele faz a historia inteira dobrar de peso.",
     story: [
@@ -1027,7 +1027,7 @@ export const characters: Character[] = [
     role: "Feiticeira especial",
     spoilerLevel: 2,
     avatarGradient: "from-[#fde68a] to-[#f97316]",
-    imageSrc: `${imageBase}/yuki-tsukumo.svg`,
+    imageSrc: `${imageBase}/yuki-tsukumo.webp`,
     tagline:
       "Yuki entra com energia de quem olha para o sistema e pergunta por que ninguem tentou quebrar isso antes.",
     story: [
@@ -1070,7 +1070,7 @@ export const characters: Character[] = [
     role: "Aliada de Hakari",
     spoilerLevel: 2,
     avatarGradient: "from-[#f5d0fe] to-[#a21caf]",
-    imageSrc: `${imageBase}/kirara-hoshi.svg`,
+    imageSrc: `${imageBase}/kirara-hoshi.webp`,
     tagline:
       "Kirara nao e so apoio do Hakari. E parte da energia alternativa que faz esse nucleo funcionar fora da velha cartilha.",
     story: [
@@ -1103,7 +1103,7 @@ export const characters: Character[] = [
     role: "Cadaver amaldicoado mutante abrupto",
     spoilerLevel: 1,
     avatarGradient: "from-[#f3f4f6] to-[#6b7280]",
-    imageSrc: `${imageBase}/panda.svg`,
+    imageSrc: `${imageBase}/panda.png`,
     tagline:
       "Panda parece alivio comico ate voce lembrar que ele tambem carrega uma historia de identidade e perda bem pesada.",
     story: [
